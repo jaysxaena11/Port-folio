@@ -7,10 +7,10 @@ import Image from "next/image"
 import { useEffect, useState, useRef } from "react"
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com/parthsaxena", label: "GitHub", color: "#ffffff" },
-  { icon: Linkedin, href: "https://linkedin.com/in/parthsaxena", label: "LinkedIn", color: "#0077b5" },
-  { icon: Instagram, href: "https://instagram.com/jaysaxena616", label: "Instagram", color: "#e1306c" },
-  { icon: Twitter, href: "https://twitter.com/parthsaxena", label: "Twitter/X", color: "#1da1f2" },
+  { icon: Github, href: "https://github.com/jaysxaena11", label: "GitHub", color: "#ffffff" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/parth-saxena-6622a2291", label: "LinkedIn", color: "#0077b5" },
+  { icon: Instagram, href: "https://www.instagram.com/jay___saxena", label: "Instagram", color: "#e1306c" },
+  { icon: Twitter, href: "https://x.com/Jaysaxena616", label: "Twitter/X", color: "#1da1f2" },
   { icon: Mail, href: "mailto:jaysaxena616@gmail.com", label: "Email", color: "#00f5ff" },
 ]
 
